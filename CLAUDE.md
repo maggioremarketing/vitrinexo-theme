@@ -106,7 +106,7 @@ onboarding sin corregir, y las dos reglas de región midiendo el blog sin correg
 
 ```yaml
 # Secrets requeridos en el repo
-SSH_HOST: 195.200.3.42
+SSH_HOST: ftp.vitrinexo.com   (escrito en deploy.yml, ya no es un secreto)
 SSH_PORT: 65002
 SSH_USERNAME: u969893599
 SSH_PRIVATE_KEY: <clave Ed25519 privada>
